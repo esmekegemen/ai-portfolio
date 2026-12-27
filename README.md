@@ -2,6 +2,8 @@
 
 I study Electrical and Electronics Engineering at Bilkent University. My projects explore how well models transfer to new people and what happens when their inputs change.
 
+**[Explore interactive results ↗](https://esmekegemen.github.io/ai-portfolio/)**
+
 [Tokenizer fairness](tokenizer-fairness/) · [Neural networks](neural-networks/) · [DistilBERT](distilbert-mrpc/) · [Activity recognition](activity-recognition/) · [Semantic switching](semantic-switching/) · [HAR paper](docs/activity-study.pdf) · [LinkedIn](https://www.linkedin.com/in/egemen-esmek-033363219/)
 
 ## What happens when a phone loses its gyroscope?
@@ -34,6 +36,14 @@ Across 500 WMT16 pairs, English BERT used 2.42 times as many tokens for Turkish 
 
 [Three neural network experiments](neural-networks/) cover regression, digit recognition and clothing classification with explicit forward and backward passes.
 
+## Project repositories
+
+- [human-activity-recognition](https://github.com/esmekegemen/human-activity-recognition)
+- [gaussian-word-embeddings](https://github.com/esmekegemen/gaussian-word-embeddings)
+- [distilbert-paraphrase-detection](https://github.com/esmekegemen/distilbert-paraphrase-detection)
+- [nlp-tokenization-analysis](https://github.com/esmekegemen/nlp-tokenization-analysis)
+- [neural-networks-from-scratch](https://github.com/esmekegemen/neural-networks-from-scratch)
+
 ## Check the results
 
 Run from the repository root with Python 3.12. These checks need no network, GPU or third-party packages.
@@ -43,4 +53,4 @@ python check.py
 python semantic-switching/run_project.py summary
 ```
 
-The first command checks the published summary tables. Each of the first two project folders gives instructions for rebuilding predictions locally. The repository excludes individual response files, pretrained weights and training checkpoints. The interactive comparison lives in [docs/index.html](docs/index.html). Open it locally or serve the docs folder with GitHub Pages.
+The first command checks the published summary tables. Each of the first two project folders gives instructions for rebuilding predictions locally. The repository excludes individual response files, pretrained weights and training checkpoints. The interactive comparison is available [online](https://esmekegemen.github.io/ai-portfolio/) or offline in [docs/index.html](docs/index.html).
