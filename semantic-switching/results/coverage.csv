@@ -1,0 +1,9 @@
+variant,target,raw,bert,number,common,dev,test
+early,participants,1418,1100,1400,1100,861,239
+early,raters,1749,1258,1693,1258,1005,253
+expanded,participants,1418,1359,1400,1356,1070,286
+expanded,raters,1749,1637,1693,1628,1297,331
+shard_a,participants,1418,1309,1400,1308,1039,269
+shard_a,raters,1749,1549,1693,1546,1236,310
+shard_b,participants,1418,1323,1400,1321,1042,279
+shard_b,raters,1749,1581,1693,1575,1255,320

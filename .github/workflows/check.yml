@@ -1,0 +1,14 @@
+name: Check published results
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  summaries:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python check.py
+      - run: python semantic-switching/run_project.py summary
